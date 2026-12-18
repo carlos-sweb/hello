@@ -1,0 +1,16 @@
+# Local test config for plugin `hello` (excluded from `z-run sdk plugin pack`)
+[app]
+name = "test-hello"
+script = "src/app.js"
+entry = "main.zig"
+out_dir = "bin"
+
+[sdk]
+linkage = "static"
+optimize = "ReleaseFast"
+
+[features]
+regex = false
+
+[plugins]
+hello = "path:."

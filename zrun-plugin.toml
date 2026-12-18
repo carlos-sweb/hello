@@ -1,0 +1,22 @@
+# z-run SDK Third-Party Plugin Manifest
+# Build logic lives transparently in `build.zig` + `build.zig.zon`.
+# Docs: https://carlos-sweb.github.io/z-run/#!/es/docs/sdk
+
+[plugin]
+name = "hello"
+version = "0.1.0"
+abi = 1
+lang = "zig"
+global = "Hello"
+init = "zrun_plugin_hello_init"
+lib = "hello"                 # Logical name -> libhello.a (POSIX) / hello.lib (Windows)
+entry = "plugin.zig"
+libc = false                # Set true if this plugin or its native libs require -lc
+
+[native]
+# Additional static libraries installed into lib/<target>/ by build.zig (logical names):
+# libs = ["foo_c"]
+
+[build]
+# Leave empty to run `zig build` via build.zig, or set an explicit custom command:
+command = ""

@@ -1,0 +1,15 @@
+.{
+    .name = .hello,
+    .version = "0.1.0",
+    .fingerprint = 0x3610a686a226e70c,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        // Add Zig dependencies with `zig fetch --save <url>`
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "zrun-plugin.toml",
+        "plugin.zig",
+    },
+}
